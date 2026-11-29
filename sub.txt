@@ -1,8 +1,8 @@
-#profile-title: 🛡️ VPN от daiilbv | Работает 5 лет
-#profile-description: 🚀 Стабильный VPN • автообновление каждые 6 ч • автоподключение к узлу с минимальной задержкой
+#profile-title: 🛡️ daiilbv | 5 лет
+#profile-description: Стабильный VPN • Автовыбор • Безлимит
 #subscription-userinfo: upload=0; download=0; total=0; expire=1953716700
-#profile-web-page-url: https://2ip.ru
-#sub-expire-button-link: https://2ip.ru
+#profile-web-page-url: https://t.me/ваш_телеграм
+#sub-expire-button-link: https://t.me/ваш_телеграм
 #subscription-auto-update-enable: 1
 #subscription-auto-update: 6
 #subscription-ping-onopen-enabled: 1
